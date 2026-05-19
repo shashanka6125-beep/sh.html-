@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hiii Ma’am</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(255,255,255,0.1),rgba(255,255,255,0.1)),
+    linear-gradient(135deg,#ffdde1,#ee9ca7,#c9d6ff,#e2e2e2);
+
+    background-size:400% 400%;
+
+    animation:gradientMove 10s ease infinite;
+
+    font-family:Arial, sans-serif;
+
+    padding:20px;
+    overflow:hidden;
+}
+.container{
+    text-align:center;
+    animation:fadeIn 1.5s ease;
+    width:100%;
+    max-width:400px;
+}
+
+h1{
+    color:black;
+    font-size:42px;
+    font-weight:500;
+    margin-bottom:15px;
+
+    text-shadow:0px 2px 8px rgba(255,255,255,0.5);
+}p{
+    color:black;
+    font-size:18px;
+    margin-bottom:25px;
+    font-weight:500;
+}
+img{
+    width:100%;
+    max-width:280px;
+
+    border-radius:20px;
+
+    box-shadow:0px 10px 25px rgba(0,0,0,0.25);
+
+    margin-bottom:25px;
+}
+
+button{
+    padding:14px 28px;
+
+    border:none;
+    border-radius:35px;
+
+    background:white;
+    color:#556b2f;
+
+    font-size:18px;
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    background:#556b2f;
+    color:white;
+}
+
+@keyframes gradientMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hiii Ma’am 🌸</h1>
+
+     <p>“I made an entire webpage just to ask one question…</p><br>
+<p>Can I finally get your Insta ID now? 👀✨”
+</p>
+
+    <img src="C:\Users\varsh\Downloads\WhatsApp Image 2026-05-20 at 3.48.06 AM.jpeg" alt="My Photo">
+    <br>
+<p>One click away from sharing your Insta ID with me 😄✨</p><br>
+    <button onclick="window.location.href='https://wa.me/919008112289'">
+    click here
+</button>
+
+</div>
+
+</body>
+</html>
